@@ -1,16 +1,23 @@
-## Hi there 👋
+## About
 
-<!--
-**spencergoldade/spencergoldade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product and design leader in Calgary. Focus areas: product ethics,
+product management, and user experience design. Case studies and
+writing at [spencergoldade.ca](https://spencergoldade.ca).
 
-Here are some ideas to get you started:
+## Open-source work includes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Product Ethics Principles](https://github.com/spencergoldade/Product-Ethics-Principles)** — Ethics guardrails for product work. Version 2.0.0.
+- **[Bulletproof Workflow](https://github.com/spencergoldade/Bulletproof-Workflow)** — AI project workflow structure.
+- **[cursor-designer](https://github.com/spencergoldade/cursor-designer)** — UX, UI, and information-architecture rules for Cursor AI.
+- **[No Regime For Me](https://github.com/spencergoldade/No-Regime-For-Me)** — WordPress plugin for civic awareness.
+
+## Side projects
+
+I also run [Monkey's Lunch](https://monkeyslunch.com), a fiction and
+tabletop games imprint.
+
+## Other info
+
+- 🔭 I’m currently working on several apps and games
+- 🌱 I’m currently learning more Python
+- 😄 Pronouns: He/him
